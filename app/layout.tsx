@@ -1,19 +1,19 @@
-import Footer from "./_components/Footer/Footer";
-import Header from "./_components/Header/Header";
-import "./globals.css";
+import type { Metadata } from 'next'
+import './globals.css'
+
+export const metadata: Metadata = {
+  title: 'ふたりのきろく',
+  description: 'ふたりだけの思い出を記録するアプリ',
+}
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode;
+  children: React.ReactNode
 }>) {
   return (
-   <html lang="ja">
-    <body>
-      <Header />
-      {children}
-      <Footer />
-    </body>
-   </html>
-  );
+    <html lang="ja">
+      <body>{children}</body>
+    </html>
+  )
 }

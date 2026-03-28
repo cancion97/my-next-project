@@ -1,21 +1,23 @@
 :root {
-  --font-mono: ui-monospace, Menlo, Monaco, 'Cascadia Mono', 'Segoe UI Mono',
-    'Roboto Mono', 'Oxygen Mono', 'Ubuntu Monospace', 'Source Code Pro',
-    'Fira Mono', 'Droid Sans Mono', 'Courier New', monospace;
-  --color-text-main: #333;
-  --color-text-sub: #999;
-  --color-text-unpainted: #fff;
-  --color-text-error: #f33;
+  --color-primary: #e8627a;
+  --color-primary-light: #fce4ea;
+  --color-primary-dark: #c44460;
+  --color-accent: #f4a7b9;
+  --color-text-main: #3d2630;
+  --color-text-sub: #9e7a84;
+  --color-text-muted: #b8a0a8;
+  --color-text-white: #fff;
   --color-bg-main: #fff;
-  --color-bg-sub: #f3f3f3;
-  --color-bg-code: #fafafa;
-  --color-bg-painted: #333;
-  --color-border-dark: #333;
-  --color-border: #ddd;
-  --color-border-light: #f3f3f3;
-  --color-current: #eee;
-  --color-button-primary: #333;
-  --border-radius: 4px;
+  --color-bg-soft: #fdf6f8;
+  --color-bg-sub: #f9eef1;
+  --color-border: #f0d8de;
+  --color-border-light: #fce8ed;
+  --color-error: #e53e3e;
+  --color-success: #38a169;
+  --border-radius: 12px;
+  --border-radius-sm: 8px;
+  --shadow: 0 2px 12px rgba(232, 98, 122, 0.12);
+  --shadow-sm: 0 1px 4px rgba(232, 98, 122, 0.08);
 }
 
 * {
@@ -32,14 +34,10 @@ body {
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', YuGothic,
-    '繝偵Λ繧ｮ繝手ｧ偵ざ ProN W3', Hiragino Kaku Gothic ProN, Arial, '繝｡繧､繝ｪ繧ｪ', Meiryo,
-    sans-serif;
+    'Hiragino Kaku Gothic ProN', Arial, 'Meiryo', sans-serif;
   color: var(--color-text-main);
+  background-color: var(--color-bg-soft);
   line-height: 1.8;
-}
-
-code {
-  font-family: menlo, inconsolata, monospace;
 }
 
 a {
@@ -50,4 +48,14 @@ a {
 ol,
 ul {
   list-style: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input,
+textarea {
+  font-family: inherit;
 }

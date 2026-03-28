@@ -1,0 +1,45 @@
+.card {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  border-radius: var(--border-radius);
+  padding: 36px 32px;
+  text-align: center;
+  color: var(--color-text-white);
+  box-shadow: 0 4px 20px rgba(232, 98, 122, 0.35);
+}
+
+.label {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-bottom: 12px;
+}
+
+.counter {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.days {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.unit {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.since {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.noDate {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.9rem;
+}

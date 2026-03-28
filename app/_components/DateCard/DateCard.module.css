@@ -1,0 +1,67 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--color-bg-main);
+  border: 1.5px solid var(--color-border-light);
+  border-radius: var(--border-radius);
+  padding: 20px 24px;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.15s;
+}
+
+.card.soon {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.countdown {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 64px;
+  text-align: center;
+}
+
+.days {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.daysLabel {
+  font-size: 0.75rem;
+  color: var(--color-text-sub);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.today {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.info {
+  flex: 1;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+  margin-bottom: 4px;
+}
+
+.date {
+  font-size: 0.82rem;
+  color: var(--color-text-sub);
+  margin-bottom: 4px;
+}
+
+.description {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
